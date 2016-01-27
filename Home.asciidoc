@@ -1,0 +1,17 @@
+Welcome to the fs2crm wiki!
+
+mkdir astaxie/
+cd astaxie/
+git clone https://github.com/astaxie/beego.git
+
+mkdir lib/
+cd lib/
+	
+
+
+mkdir yeldars/
+cd yeldars/
+git clone https://github.com/yeldars/fs2crm.git
+go install github.com/yeldars/fs2crm
+
+
