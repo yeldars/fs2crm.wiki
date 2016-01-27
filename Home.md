@@ -1,4 +1,4 @@
-Welcome to the fs2crm wiki!
+# Welcome to the fs2crm wiki!
 
 mkdir astaxie/
 cd astaxie/
