@@ -3,11 +3,12 @@
 mkdir astaxie/
 cd astaxie/
 git clone https://github.com/astaxie/beego.git
-
+cd ..
 mkdir lib/
 cd lib/
+git clone https://github.com/lib/pq.git
 	
-
+cd ..
 
 mkdir yeldars/
 cd yeldars/
